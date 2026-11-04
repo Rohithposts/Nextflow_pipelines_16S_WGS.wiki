@@ -8,3 +8,5 @@ The python re.search() function was used for this process.
 2) Since the primers are already trimmed off usign qiime cutadapt, all the input numeric values for qiime dada2 are 0.
 
 3) The SILVA Database used for taxonomy classification is the full-length,uniform SILVA_144_SSURef_NR99 classifier from the official SILVA Database.
+
+4) An active internet conenction is required when running the pipeline as the pipeline downloads reference databases and downloads many conda based tools
